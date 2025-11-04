@@ -1,5 +1,5 @@
-*   [Deutsch](docs/README.de.md)
-*   [English](README.md) <!-- Diese Datei -->
+*   [Deutsch](de.Start)
+*   [English](Home) <!-- Diese Datei -->
 
 
 
