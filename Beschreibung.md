@@ -6,5 +6,5 @@ Erstellen von schriftlichen Leistungsüberprüfungen (Tests, ...) oder von
 ***ex**am* und ***ex**ercise*, das "n" als Kurzform von *"a**n**d"* und
 *"SOL"* für ***sol**ution*. Es erlaubt die Kennzeichnung von Aufgaben
 mit Anforderungsbereichen, wie sie in Deutschland an Schulen praktiziert
-werden. Es gibt Umgebungen, die auch für Verbatim[^1]-Inhalte geeignet
+werden. Es gibt Umgebungen, die auch für Verbatim-Inhalte geeignet
 sind.
