@@ -13,10 +13,9 @@ Joachim Wirth, 03.11.2025,Dokumentation zum Paket *EXnSOL*
 
 **AFB**  "AFB" ist die Abkürzung für "Anforderungsbereiche". Diese sind im deutschen Bildungssystem gebräuchlich. (AFB I = Reproduktion, AFB II = Transfer und Organisation von Wissen, AFB III = Urteilsfindung und Problemlösung).
 
-#  Voreinstellungen für die LaTeX-Datei  {#Voreinstellungen}
+#  Voreinstellungen
 
-Die Makros und Umgebungen des Pakets EXnSOL können mit verschiedenen
-Dokumentenklassen kombiniert werden. Erprobt sind die Dokumentenklassen
+Die Makros und Umgebungen des Pakets EXnSOL können mit verschiedenen Dokumentenklassen kombiniert werden. Erprobt sind die Dokumentenklassen
 *article* oder *scrartcl*.
 
 Das Paket wird mit [\\**usepackage \[options\]{ EXnSOL
