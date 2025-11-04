@@ -1,4 +1,6 @@
-Willkommen beim Wiki zum Latex-Paket EXnSOL!
+*   [Deutsch](docs/README.de.md)
+*   [English](README.md) <!-- Diese Datei -->
+
 
 
 
