@@ -1,7 +1,3 @@
----
-Joachim Wirth, 03.11.2025,Dokumentation zum Paket *EXnSOL*
----
-
 ## Begriffsdefinitionen für diese Dokumentation
 
 **EX**   Von "*EX*" wie "*examen*" oder "*exercise*"
