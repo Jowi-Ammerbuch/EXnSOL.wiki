@@ -1,45 +1,9 @@
 ---
 author:
 - Joachim Wirth
-date: 18.01.2024
+date: 03.11.2025
 title: Dokumentation zum Paket *EXnSOL*
 ---
-
-# Version und Changelog
-
-0.6
-
--   Stringentere Benennung von Makros und Umgebungen
-
-    -   Aus Macro \\solution wird \\SOL
-
-    -   Aus Macro \\inSOL wird \\SOL\*
-
-    -   Aus Umgebungen EX, EX\*, SOL und SOL\* wird EXv, EXv\*, SOLv und
-        SOLv\*
-
--   Optionales Argument in SOL (früher solution) wird eine Breite, statt
-    der Farbe.
-
-# Einführung
-
-## Über EXnSOL
-
-Das Paket EXnSOL ist eine Sammlung von Makros und Umgebungen zum
-Erstellen von schriftlichen Leistungsüberprüfungen (Tests, ...) oder von
-Übungen (Arbeitsblätter, ...). *EXnSOL*, von "EX" für englisch
-***ex**am* und ***ex**ercise*, das "n" als Kurzform von *"a**n**d"* und
-*"SOL"* für ***sol**ution*. Es erlaubt die Kennzeichnung von Aufgaben
-mit Anforderungsbereichen, wie sie in Deutschland an Schulen praktiziert
-werden. Es gibt Umgebungen, die auch für Verbatim[^1]-Inhalte geeignet
-sind.
-
-## Lizenz
-
-Copyright   2024 Joachim Wirth. Gestattet ist das Kopieren, Verteilen
-und Anpassen unter Einhaltung der LaTeX Project Public License, Version
-1.3.2 Das Paket wird vom Autor gepﬂegt (Status author-maintained in der
-LaTeX Project Public License).
 
 ## Begriffsdefinitionen für diese Dokumentation
 
