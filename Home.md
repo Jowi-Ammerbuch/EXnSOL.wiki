@@ -1,4 +1,4 @@
-*   [Deutsch](de%7CBeschreibung)
+*   [Deutsch]((de)-Start)
 *   [English](Home) <!-- Diese Datei -->
 
 
