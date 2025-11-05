@@ -1,5 +1,5 @@
-*   [Deutsch]((de)-Start)
-*   [English](Home) <!-- Diese Datei -->
+* [Deutsch]((de)-Start)
+* [English](Home) <!-- Diese Datei -->
 
 
 
